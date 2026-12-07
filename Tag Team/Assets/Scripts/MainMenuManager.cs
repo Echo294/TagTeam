@@ -30,7 +30,10 @@ public class MainMenuManager : MonoBehaviour
         SceneManager.LoadScene(gameSceneName);
     }
     void openStore()
+{
+    if (!string.IsNullOrWhiteSpace(linkText))
     {
-        Application.OpenURL("https://curly-space-potato-v6wr7jx96j692x779-5000.app.github.dev/shop.html");
+        Application.OpenURL(linkText.Trim());
     }
+}
 }
