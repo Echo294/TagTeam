@@ -31,7 +31,6 @@ public class MainMenuManager : MonoBehaviour
     }
     void openStore()
     {
-        if(linkText != null)
-            Application.OpenURL(linkText);
+        Application.OpenURL("https://curly-space-potato-v6wr7jx96j692x779-5000.app.github.dev/shop.html");
     }
 }
